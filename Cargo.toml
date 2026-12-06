@@ -10,6 +10,7 @@ edition = "2021"
 license = "MIT OR Apache-2.0"
 authors = ["GLASTOR Core <founder@glastor.es>"]
 repository = "https://github.com/glastor-core/pii-veil"
+homepage = "https://glastor.es"
 keywords = ["pii", "anonymization", "dlp", "llm", "mcp"]
 categories = ["command-line-utilities", "text-processing", "cryptography"]
 
