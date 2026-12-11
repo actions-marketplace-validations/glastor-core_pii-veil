@@ -238,3 +238,11 @@ We offer enterprise licenses and dedicated infrastructure solutions:
 📩 **Need Enterprise On-Premise deployment, SOC 2 / HIPAA compliance logs, or custom rules?**
 Contact us directly at: **[founder@glastor.es](mailto:founder@glastor.es)**
 
+---
+
+## Engineered by Glastor
+
+Built and maintained by **[Glastor](https://glastor.es)** — Rust Systems Engineering & AI Privacy (@glastor-core).
+
+- **Technical Deep-Dive (RFD-007):** [How we built a 165 µs reversible PII anonymizer for LLMs and MCP in Rust](https://glastor.es/recursos/pii-veil-sub-millisecond-llm-anonymizer)
+- **Enterprise Rust Audits & Consulting:** [glastor.es/en](https://glastor.es/en)

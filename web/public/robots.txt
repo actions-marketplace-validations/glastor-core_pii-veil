@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# Official Glastor WASM Demo — https://glastor.es
